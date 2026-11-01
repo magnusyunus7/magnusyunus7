@@ -16,7 +16,7 @@
 - Final-year **Computer Science & Design** student at the Singapore University of Technology and Design, graduating **May 2027**
 - Interested in **applied AI**: LLM fine-tuning, RAG, agents, and getting AI to work reliably inside real organisations
 - I enjoy taking a messy, real-world problem apart, understanding how the existing system works, and building something that holds up in practice
-- Currently looking for **AI Engineer / Software Engineer** roles starting mid-2027
+- Currently looking for **AI Engineer** related roles starting mid-2027
 
 ### Experience
 

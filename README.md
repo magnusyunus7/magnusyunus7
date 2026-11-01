@@ -60,4 +60,4 @@
 
 ---
 
-<p align="center"><i>Open to AI Engineer and Software Engineer opportunities in Singapore — feel free to reach out.</i></p>
+<p align="center"><i>Open to AI Engineer opportunities in Singapore — feel free to reach out.</i></p>

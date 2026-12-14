@@ -47,7 +47,7 @@ No game code or data is in the repository; you dump your own disc.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**AstroDX-autocharter**](https://github.com/magnusyunus7/AstroDX-autocharter) | Local app that turns an uploaded song into a draft rhythm-game chart: timing check, section analysis, level-paced generation and `.adx` export *(paused)* | Python |
+| [**AstroDX-autocharter**](https://github.com/magnusyunus7/AstroDX-autocharter) | Local app that turns an uploaded song into an AstroDX draft chart: timing check, section analysis, level-paced generation and `.adx` export *(Development paused)* | Python |
 | [**foobar2000-discordrpc-reborn**](https://github.com/magnusyunus7/foobar2000-discordrpc-reborn) | Spotify-style Discord Rich Presence for foobar2000, with album art and a live progress bar | Python |
 | [**seitokai-offline-server**](https://github.com/magnusyunus7/seitokai-offline-server) | Offline server that keeps discontinued Interactive Studio mobile games playable: replays recorded traffic, serves local CDN files with a fallback, and supports custom configs | Python |
 | [**NLP-Final-Project-Team-24**](https://github.com/magnusyunus7/NLP-Final-Project-Team-24) | GPT-2 and AdamW implemented from scratch, XNLI fine-tuning, HANS evaluation and de-biasing (SUTD 50.040) | Python, PyTorch |

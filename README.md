@@ -27,7 +27,7 @@
 
 **AI Intern, Kuok (Singapore) Limited** · Sep 2025 – Jan 2026
 - Built an end-to-end Python pipeline for an internal knowledge chatbot: PDF extraction with **Azure OpenAI** → structured JSONL datasets → fine-tuning a **Qwen**-based LLM with **Axolotl**
-- Evaluated fine-tuning against RAG through systematic experiments (hyperparameters, dataset expansion, architecture changes), reaching **~73% response accuracy** and identifying limits in numerical precision
+- Tested whether fine-tuning alone could reach RAG-level quality through systematic experiments (hyperparameters, dataset expansion, architecture changes), reaching ~73% response accuracy and identifying limits in numerical precision
 
 ### Featured project
 
